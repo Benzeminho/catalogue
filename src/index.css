@@ -108,7 +108,7 @@
 }
 
 :root:has(.error),
-:root:has(main > a[href="/"]) {
+:root:has(main > a[href$="/"]) {
   --sky: #2a3160;
   --sky-text: var(--paper);
   --planet: #6b7390;
