@@ -1,7 +1,7 @@
-function ErrorMessage({ message }) {
+function ErrorMessage({ title = 'Impossible de charger les personnages', message }) {
   return (
     <div className="error" role="alert">
-      <strong>Impossible de charger les personnages</strong>
+      <strong>{title}</strong>
       <p>{message}</p>
     </div>
   );
