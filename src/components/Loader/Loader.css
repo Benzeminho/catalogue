@@ -1,0 +1,31 @@
+.loader {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  font-weight: 700;
+  color: var(--ink);
+  background-color: var(--paper);
+}
+
+.spinner {
+  position: relative;
+  width: 1.5rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background-color: var(--mustard);
+}
+
+.spinner::after {
+  content: '';
+  position: absolute;
+  inset: 0.5rem -0.5rem;
+  border: 3px solid var(--tangerine);
+  border-radius: 50%;
+  animation: spinner-orbit 1.4s linear infinite;
+}
+
+@keyframes spinner-orbit {
+  to { rotate: 360deg; }
+}

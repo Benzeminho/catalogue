@@ -1,0 +1,22 @@
+.error {
+  max-width: 40rem;
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  color: var(--paper);
+  background-color: var(--ink);
+  border: 3px solid var(--tangerine);
+}
+
+.error strong {
+  display: block;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 1.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--mustard);
+}
+
+.error p {
+  margin: var(--space-1) 0 0;
+}

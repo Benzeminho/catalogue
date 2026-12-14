@@ -1,3 +1,4 @@
+import './CharacterGrid.css';
 import CharacterCard from '../CharacterCard/CharacterCard';
 import Loader from '../Loader/Loader';
 import ErrorMessage from '../ErrorMessage/ErrorMessage';

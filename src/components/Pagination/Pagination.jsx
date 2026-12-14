@@ -1,3 +1,5 @@
+import './Pagination.css';
+
 function Pagination({ page, pages, onPageChange }) {
   return (
     <nav className="pagination" aria-label="Pagination">

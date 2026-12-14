@@ -1,3 +1,4 @@
+import './CharacterCard.css';
 import { Link } from 'react-router';
 
 function CharacterCard({ id, name, image, status, species }) {

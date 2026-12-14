@@ -1,3 +1,5 @@
+import './ErrorMessage.css';
+
 function ErrorMessage({ title = 'Impossible de charger les personnages', message }) {
   return (
     <div className="error" role="alert">

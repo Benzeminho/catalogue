@@ -1,3 +1,5 @@
+import './SearchForm.css';
+
 function SearchForm({ name, onNameChange, status, onStatusChange }) {
   function handleSubmit(e) {
     e.preventDefault();
