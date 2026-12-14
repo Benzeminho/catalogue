@@ -11,6 +11,13 @@ function CharacterPage() {
   const [error, setError] = useState(null);
 
   useEffect(() => {
+    let title = 'Fiche personnage';
+    if (character) title = character.name;
+    if (error) title = 'Personnage introuvable';
+    document.title = `${title} – Catalogue Rick and Morty`;
+  }, [character, error]);
+
+  useEffect(() => {
     let ignore = false;
     async function loadCharacter() {
       try {

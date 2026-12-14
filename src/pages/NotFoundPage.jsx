@@ -1,6 +1,11 @@
+import { useEffect } from 'react';
 import { Link } from 'react-router';
 
 function NotFoundPage() {
+  useEffect(() => {
+    document.title = 'Page introuvable – Catalogue Rick and Morty';
+  }, []);
+
   return (
     <>
       <h1>Page introuvable</h1>

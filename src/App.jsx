@@ -8,8 +8,9 @@ import NotFoundPage from './pages/NotFoundPage';
 function App() {
   return (
     <>
+      <a href="#contenu" className="skip-link">Aller au contenu</a>
       <Navbar />
-      <main>
+      <main id="contenu" tabIndex={-1}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/catalogue">

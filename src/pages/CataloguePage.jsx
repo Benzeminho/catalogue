@@ -15,6 +15,10 @@ function CataloguePage() {
   const [status, setStatus] = useState('');
 
   useEffect(() => {
+    document.title = 'Catalogue – Catalogue Rick and Morty';
+  }, []);
+
+  useEffect(() => {
     let ignore = false;
     async function loadCharacters() {
       try {

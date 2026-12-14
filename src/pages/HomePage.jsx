@@ -1,6 +1,11 @@
+import { useEffect } from 'react';
 import { Link } from 'react-router';
 
 function HomePage() {
+  useEffect(() => {
+    document.title = 'Accueil – Catalogue Rick and Morty';
+  }, []);
+
   return (
     <>
       <h1>Accueil</h1>
