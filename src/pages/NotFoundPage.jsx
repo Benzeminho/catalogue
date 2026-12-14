@@ -1,4 +1,4 @@
-import { Link } from 'react-router'
+import { Link } from 'react-router';
 
 function NotFoundPage() {
   return (
@@ -7,7 +7,7 @@ function NotFoundPage() {
       <p>Cette adresse ne correspond à aucune page.</p>
       <Link to="/">Retour à l'accueil</Link>
     </>
-  )
+  );
 }
 
-export default NotFoundPage
+export default NotFoundPage;

@@ -1,9 +1,9 @@
-import { Routes, Route } from 'react-router'
-import Navbar from './components/Navbar'
-import HomePage from './pages/HomePage'
-import CataloguePage from './pages/CataloguePage'
-import CharacterPage from './pages/CharacterPage'
-import NotFoundPage from './pages/NotFoundPage'
+import { Routes, Route } from 'react-router';
+import Navbar from './components/Navbar/Navbar';
+import HomePage from './pages/HomePage';
+import CataloguePage from './pages/CataloguePage';
+import CharacterPage from './pages/CharacterPage';
+import NotFoundPage from './pages/NotFoundPage';
 
 function App() {
   return (
@@ -20,7 +20,7 @@ function App() {
         </Routes>
       </main>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

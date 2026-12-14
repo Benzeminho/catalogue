@@ -1,5 +1,5 @@
 function CataloguePage() {
-  return <h1>Catalogue</h1>
+  return <h1>Catalogue</h1>;
 }
 
-export default CataloguePage
+export default CataloguePage;

@@ -1,4 +1,4 @@
-import { Link } from 'react-router'
+import { Link } from 'react-router';
 
 function HomePage() {
   return (
@@ -7,7 +7,7 @@ function HomePage() {
       <p>Les personnages de Rick and Morty.</p>
       <Link to="/catalogue">Voir le catalogue</Link>
     </>
-  )
+  );
 }
 
-export default HomePage
+export default HomePage;
