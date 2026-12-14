@@ -4,6 +4,8 @@ Projet final du cours React (B3) : un catalogue des personnages de la série Ric
 
 **Site en ligne : https://benzeminho.github.io/catalogue/**
 
+> Ce README a été rédigé par une IA.
+
 ## Fonctionnalités
 
 - Liste des 826 personnages, 20 par page, avec pagination.
